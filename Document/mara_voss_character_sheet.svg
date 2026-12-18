@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#e9ecef"/>
+  <g font-family="Arial, sans-serif" fill="#121820">
+    <text x="56" y="58" font-size="34" font-weight="700">MARA VOSS</text>
+    <text x="56" y="84" font-size="15" fill="#56616d">29 • STREET MEDIC • ANDROGYNOUS / NONBINARY</text>
+  </g>
+
+  <g stroke="#aab2ba" stroke-width="2" fill="#f7f8f9">
+    <rect x="40" y="110" width="760" height="640" rx="10"/>
+    <line x1="420" y1="110" x2="420" y2="750" stroke="#d1d6db"/>
+  </g>
+
+  <g font-family="Arial, sans-serif" fill="#56616d">
+    <text x="80" y="145" font-size="18" font-weight="700">FRONT VIEW</text>
+    <text x="460" y="145" font-size="18" font-weight="700">SIDE PROFILE</text>
+  </g>
+
+  <!-- Front silhouette -->
+  <g stroke="#20272e" stroke-width="5" stroke-linejoin="round">
+    <!-- Head and hair -->
+    <ellipse cx="220" cy="235" rx="78" ry="98" fill="#9a6a51"/>
+    <path d="M144 220 Q132 128 220 130 Q308 130 298 230 L280 185 Q220 176 159 220Z" fill="#aeb8c2"/>
+    <path d="M164 170 Q152 230 145 248 M278 170 Q292 230 299 248" fill="none" stroke="#aeb8c2" stroke-width="18" stroke-linecap="round"/>
+    <!-- Face -->
+    <path d="M178 240 Q220 260 262 240" fill="none" stroke="#3c1e16" stroke-width="3"/>
+    <rect x="174" y="226" width="34" height="14" rx="7" fill="#18252a" stroke="#5ef2c5" stroke-width="3"/>
+    <rect x="232" y="226" width="34" height="14" rx="7" fill="#18252a" stroke="#5ef2c5" stroke-width="3"/>
+    <circle cx="191" cy="233" r="5" fill="#ffb33b" stroke="none"/>
+    <circle cx="249" cy="233" r="5" fill="#ffb33b" stroke="none"/>
+    <path d="M220 239 L208 281 L225 285" fill="none" stroke="#6d4838" stroke-width="3"/>
+    <path d="M184 298 Q220 322 256 298" fill="none" stroke="#6d4838" stroke-width="3"/>
+    <!-- cybernetic brow implant -->
+    <path d="M145 211 Q168 193 199 201" fill="none" stroke="#58dfc0" stroke-width="6"/>
+    <circle cx="151" cy="207" r="5" fill="#58dfc0" stroke="none"/>
+    <!-- Neck -->
+    <rect x="184" y="316" width="72" height="58" rx="24" fill="#9a6a51"/>
+    <!-- Trench -->
+    <path d="M124 385 Q130 344 184 328 L256 328 Q310 344 316 385 L348 630 L92 630Z" fill="#30383f"/>
+    <path d="M184 342 L220 416 L256 342" fill="#4c5a63"/>
+    <path d="M220 416 L220 630" fill="none" stroke="#58dfc0" stroke-width="5"/>
+    <!-- teal panels -->
+    <path d="M124 392 L184 414 L160 478 L112 465Z" fill="#1b9e87"/>
+    <path d="M316 392 L256 414 L280 478 L328 465Z" fill="#1b9e87"/>
+    <!-- Amber armor -->
+    <path d="M150 440 L194 425 L208 500 L164 514Z" fill="#c98a32"/>
+    <path d="M290 440 L246 425 L232 500 L276 514Z" fill="#c98a32"/>
+    <!-- Arms and gloves -->
+    <path d="M124 390 Q82 470 68 552 L118 566 Q132 494 160 430Z" fill="#30383f"/>
+    <path d="M316 390 Q358 470 372 552 L322 566 Q308 494 280 430Z" fill="#30383f"/>
+    <path d="M68 552 Q62 584 84 610 Q112 606 118 566Z" fill="#20272e"/>
+    <path d="M372 552 Q378 584 356 610 Q328 606 322 566Z" fill="#20272e"/>
+    <!-- Boots and legs -->
+    <path d="M114 630 L208 630 L198 684 L116 684Z" fill="#1d252b"/>
+    <path d="M232 630 L326 630 L324 684 L242 684Z" fill="#1d252b"/>
+    <path d="M116 684 Q108 710 92 724 L190 724 Q206 710 198 684Z" fill="#11171b"/>
+    <path d="M242 684 Q234 710 246 724 L344 724 Q330 710 324 684Z" fill="#11171b"/>
+  </g>
+
+  <!-- Trauma injector -->
+  <g stroke="#20272e" stroke-width="4">
+    <rect x="50" y="565" width="120" height="38" rx="18" fill="#d9e3e7" transform="rotate(-18 110 584)"/>
+    <rect x="67" y="555" width="82" height="18" rx="8" fill="#58dfc0" transform="rotate(-18 108 564)"/>
+  </g>
+
+  <!-- Side profile -->
+  <g stroke="#20272e" stroke-width="5" stroke-linejoin="round">
+    <ellipse cx="578" cy="245" rx="70" ry="92" fill="#9a6a51"/>
+    <path d="M515 215 Q500 130 575 132 Q630 130 638 190 L608 181 Q546 178 515 215Z" fill="#aeb8c2"/>
+    <path d="M638 188 Q665 220 625 258 L648 270 Q616 298 608 258Z" fill="#9a6a51"/>
+    <ellipse cx="613" cy="236" rx="14" ry="8" fill="#18252a" stroke="#58dfc0"/>
+    <circle cx="616" cy="236" r="4" fill="#ffb33b" stroke="none"/>
+    <path d="M612 279 Q598 302 616 320" fill="none" stroke="#6d4838" stroke-width="3"/>
+    <path d="M542 327 L620 327 L638 370 L510 370Z" fill="#30383f"/>
+    <path d="M510 370 Q495 420 510 630 L668 630 Q650 420 638 370Z" fill="#30383f"/>
+    <path d="M510 405 L638 405 L628 470 L520 470Z" fill="#1b9e87"/>
+    <path d="M520 470 L628 470 L610 530 L535 530Z" fill="#c98a32"/>
+    <path d="M510 630 L668 630 L650 684 L528 684Z" fill="#1d252b"/>
+  </g>
+
+  <!-- backpack and gauntlet side -->
+  <g stroke="#20272e" stroke-width="4">
+    <rect x="465" y="390" width="58" height="180" rx="18" fill="#20272e"/>
+    <rect x="472" y="420" width="44" height="76" rx="8" fill="#1b9e87"/>
+    <rect x="635" y="520" width="90" height="32" rx="14" fill="#d9e3e7" transform="rotate(8 680 536)"/>
+  </g>
+
+  <!-- Palette -->
+  <g transform="translate(840 110)">
+    <text x="0" y="35" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#121820">PALETTE</text>
+    <g font-family="Arial, sans-serif" font-size="13">
+      <rect x="0" y="54" width="250" height="45" rx="6" fill="#30383f"/><text x="14" y="82" fill="#fff">CHARCOAL #30383F</text>
+      <rect x="0" y="108" width="250" height="45" rx="6" fill="#1b9e87"/><text x="14" y="136" fill="#fff">SURGICAL TEAL #1B9E87</text>
+      <rect x="0" y="162" width="250" height="45" rx="6" fill="#c98a32"/><text x="14" y="190" fill="#171c20">AMBER RUBBER #C98A32</text>
+      <rect x="0" y="216" width="250" height="45" rx="6" fill="#aeb8c2"/><text x="14" y="244" fill="#171c20">SILVER DREADS #AEB8C2</text>
+      <rect x="0" y="270" width="250" height="45" rx="6" fill="#9a6a51"/><text x="14" y="298" fill="#fff">SKIN #9A6A51</text>
+    </g>
+
+    <text x="0" y="356" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#121820">DETAILS</text>
+    <g font-family="Arial, sans-serif" font-size="13" fill="#56616d">
+      <text x="0" y="386">• Silver micro-dreads in low knot</text>
+      <text x="0" y="414">• Left brow scar + teal cybernetic implant</text>
+      <text x="0" y="442">• Amber luminous irises</text>
+      <text x="0" y="470">• Ballistic trench + anatomical seams</text>
+      <text x="0" y="498">• Trauma injector gauntlet</text>
+      <text x="0" y="526">• Magnetic medical-case backpack</text>
+      <text x="0" y="554">• Reinforced matte boots</text>
+    </g>
+
+    <rect x="0" y="586" width="250" height="164" rx="8" fill="#f3f5f6" stroke="#aab2ba"/>
+    <text x="16" y="614" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#121820">LIGHTING</text>
+    <text x="16" y="640" font-family="Arial, sans-serif" font-size="13" fill="#56616d">Cool cyan rim light</text>
+    <text x="16" y="664" font-family="Arial, sans-serif" font-size="13" fill="#56616d">Warm amber medical accents</text>
+    <text x="16" y="688" font-family="Arial, sans-serif" font-size="13" fill="#56616d">Neutral clinical background</text>
+    <text x="16" y="712" font-family="Arial, sans-serif" font-size="13" fill="#56616d">Soft gallery-facing shadow</text>
+  </g>
+</svg>
